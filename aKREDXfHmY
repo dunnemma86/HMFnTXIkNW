@@ -1,0 +1,19 @@
+from random import randint
+
+list_numbers = []
+
+for i in range(10):
+    num = randint(1, 100)
+    list_numbers.append(num)
+
+print("Random numbers list:", list_numbers)
+
+max_num = max(list_numbers)
+min_num = min(list_numbers)
+
+print("Max number:", max_num)
+print("Min number:", min_num)
+
+sum_numbers = sum(list_numbers)
+
+print("Sum of numbers:", sum_numbers)
